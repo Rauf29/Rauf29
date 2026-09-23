@@ -139,9 +139,15 @@ I also practice **competitive programming and problem solving**, mainly using **
   **Live:** [currency-converter-byrauf.netlify.app](https://currency-converter-byrauf.netlify.app/)
 
 - **🧑‍💻 DevStack**  
-  A JavaScript-based developer-focused web project.  
-  **Tech:** `HTML` `CSS` `JavaScript`  
+  A responsive developer-focused web application built with React, featuring a modern UI and interactive components.  
+  **Tech:** `React` `JavaScript` `HTML` `CSS` `Tailwind CSS`  
   **Live:** [devstack-rauf.netlify.app](https://devstack-rauf.netlify.app/)
+
+- **📚 Book Vibe**  
+  A modern book discovery and management web application built with Next.js, featuring book listings, details, wishlist, and reading management.  
+  **Tech:** `Next.js` `React` `TypeScript` `Tailwind CSS`  
+  **Live:** [book-vibe-byrauf.netlify.app](https://book-vibe-byrauf.netlify.app/)
+    
 <br/>
 
 ## 📊 GitHub Stats
