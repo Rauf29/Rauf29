@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Rauf 👋
+# Hi, I'm Rauful Islam 👋
 
 ### Full-Stack Web Developer — Laravel · WordPress · React · Next.js
 
