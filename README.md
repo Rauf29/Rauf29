@@ -141,23 +141,16 @@ I also practice **competitive programming and problem solving**, mainly using **
 - **🧑‍💻 DevStack**  
   A responsive developer-focused web application built with React, featuring a modern UI and interactive components.  
   **Tech:** `React` `JavaScript` `HTML` `CSS` `Tailwind CSS`  
-  **Live:** [devstack-rauf.netlify.app](https://devstack-rauf.netlify.app/)
+  **Live:** [devstack-rauf.netlify.app](https://devstack-rauf.netlify.app/) · **Code:** [github.com/Rauf29/DevStack](https://github.com/Rauf29/DevStack)
 
 - **📚 Book Vibe**  
   A modern book discovery and management web application built with Next.js, featuring book listings, details, wishlist, and reading management.  
   **Tech:** `Next.js` `React` `TypeScript` `Tailwind CSS`  
-  **Live:** [book-vibe-byrauf.netlify.app](https://book-vibe-byrauf.netlify.app/)
+  **Live:** [book-vibe-byrauf.netlify.app](https://book-vibe-byrauf.netlify.app/) · **Code:** [github.com/Rauf29/Book-Vibe](https://github.com/Rauf29/Book-Vibe)
     
 <br/>
 
-## 📊 GitHub Stats
 
-<div align="center">
-<img height="165" src="https://github-readme-stats-ten-lake-15.vercel.app/api?username=Rauf29&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
-<img height="165" src="https://github-readme-stats-ten-lake-15.vercel.app/api/top-langs/?username=Rauf29&layout=compact&theme=tokyonight&hide_border=true" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Rauf29&theme=tokyonight&hide_border=true" />
-</div>
 
 <br/>
 
@@ -169,7 +162,7 @@ I also practice **competitive programming and problem solving**, mainly using **
 <a href="https://www.facebook.com/rauf.profile/"><img src="https://img.shields.io/badge/Facebook-Connect-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
 <a href="https://wa.me/8801303204028"><img src="https://img.shields.io/badge/WhatsApp-Chat-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" /></a>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Rauf29&style=for-the-badge&color=blue)
+
 
 <i>Building. Learning. Shipping. Improving.</i>
 
